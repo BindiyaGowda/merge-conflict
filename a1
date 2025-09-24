@@ -1,1 +1,5 @@
+keep it<<<<<<< HEAD
 feature-1 modified a1
+=======
+feature-2 modified a1
+>>>>>>> feature-2
